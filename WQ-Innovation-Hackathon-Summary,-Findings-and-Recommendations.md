@@ -17,6 +17,15 @@ Examples of tools
 
 
 ## Results
+## Take aways
+* Challenge is not unique to participants, it's widespread issue
+* We can do better in bringing data to action, many people face the same issues but they are not being tackled although we have good examples how to
+* Interpret the data into plain language easily understandable
+* Importance of combining natural science with socio-economic data (costs of inaction)
+* Start with the audience, not with the data
+* What is important for the stakeholder / solution implementer? You have to change your perspective
+* For next hackathon we need a wider mix of experts (social scientists)
+* Make better use of existing data, collecting new data in not always the solution
 
 ## Recommendations
 * Webinar to collect solutions form around the world to be integrated into the toolbox (lightning talks) => WWQA
