@@ -35,11 +35,12 @@ Examples of tools
 * Promotion through Social Media, starting from Challenge participants
 * Make a storymap out of the challenge => WWQH
 * Outreach through citizen platforms
+* Share the outout on the WWQH, make it open for testing
+* Invite feedback
 
 ## Support
 * Tap into the WWQA
-* Share the outout on the WWQH, make it open for testing
-* Invite feedback
+* 
 *
 
 
