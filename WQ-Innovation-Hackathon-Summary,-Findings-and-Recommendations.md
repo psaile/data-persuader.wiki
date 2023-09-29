@@ -1,3 +1,36 @@
 # WQ Innovation Workshop, Petten, 27.-29.09.2023
 
 ## Challenge 1: From Data to Action
+
+Ideas for carrying on/next steps
+* Work out toolbox, collecting collective experience from the group
+
+Examples of tools
+* [WWF Canada Watershed reports](https://watershedreports.wwf.ca/)
+* [LAWA New Zealand](https://www.lawa.org.nz/)
+* [AquaExplorer](https://www.aquaexplorer.net/)
+* [ANA WQ Dashboard](https://www.snirh.gov.br/portal/)
+* [WQ Platform Bogota,Colombia](https://oab.ambientebogota.gov.co/redes-de-sistemas-de-informacion-ambiental/red-de-calidad-hidrica-de-bogota/)
+* [Stiemer lab](https://stiemerlab.be/kaart/)
+* [CNEMC Water quality indicators, China](https://zz.cnecm.)
+* [Chesapeake Bay Dashboard](https://gis.chesapeakebay.net/wip/dashboard/)
+
+
+## Results
+
+## Recommendations
+* Webinar to collect solutions form around the world to be integrated into the toolbox (lightning talks) => WWQA
+* Webinar to test the framework with people
+* Collect and share more tools/examples (working and not)
+* Peer-reviewed journal publication on generic framework
+* Promotion through Social Media, starting from Challenge participants
+* Make a storymap out of the challenge => WWQH
+* Outreach through citizen platforms
+
+## Support
+* Tap into the WWQA
+* Share the outout on the WWQH, make it open for testing
+* Invite feedback
+*
+
+
